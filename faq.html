@@ -1,0 +1,196 @@
+﻿<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beshariq IT Center | FAQ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav id="navbar">
+      <a href="index.html" class="nav-logo">
+        <img src="./assets/logo.png" alt="" width="80" height="80" />
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Bosh sahifa</a></li>
+        <li><a href="courses.html">Kurslar</a></li>
+        <li><a href="roadmap.html">Roadmap</a></li>
+        <li><a href="career.html">Karyera</a></li>
+        <li><a href="faq.html" class="active">FAQ</a></li>
+        <li><a href="contact.html">Aloqa</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Rang rejimini almashtirish"
+          aria-pressed="false"
+          title="Rang rejimini almashtirish"
+        >
+          <i class="fas fa-moon theme-toggle-icon" aria-hidden="true"></i>
+        </button>
+        <a href="tel:+998947704100" class="nav-cta"> Qo'ng'iroq</a>
+      </div>
+      <div class="nav-burger" id="burger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="nav-mobile" id="mobileMenu">
+      <a href="index.html">Bosh sahifa</a>
+      <a href="courses.html">Kurslar</a>
+      <a href="roadmap.html">Roadmap</a>
+      <a href="career.html">Karyera</a>
+      <a href="faq.html" class="active">FAQ</a>
+      <a href="contact.html">Aloqa</a>
+    </div>
+
+<!-- FAQ -->
+    <section id="faq">
+      <div class="section-tag">Savollar</div>
+      <h2 class="section-title reveal">FAQ</h2>
+      <p class="section-sub reveal reveal-delay-1">
+        Ko'p so'raladigan savollar.
+      </p>
+
+      <div class="faq-list">
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <button class="faq-q">
+            <span class="faq-q-text">Kompyuterim yo'q — o'qiy olamanmi?</span>
+            <div class="faq-icon">+</div>
+          </button>
+          <div class="faq-a">
+            <p>
+              Ha. Birinchi 1–2 oy barcha kurslarni telefon bilan boshlash
+              mumkin. Python — Pydroid3, Dizayn — Canva mobile, Ingliz tili —
+              ixtiyoriy telefonda. Kompyuter kerak bo'lganda markaz kompyuteri
+              bor — dars vaqtida foydalanasiz. O'quvchilarimizning 40%i birinchi
+              3 oyda telefonda ishlagan.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <button class="faq-q">
+            <span class="faq-q-text">Qancha vaqtda pul ishlab boshlayman?</span>
+            <div class="faq-icon">+</div>
+          </button>
+          <div class="faq-a">
+            <p>
+              Dizayn: 2–4 oy (mahalliy buyurtmalar tezroq). Python/Bot: 3–5 oy.
+              AI tools: 1–2 oy (samaradorlik uchun). Web: 4–6 oy. Ingliz tili:
+              6–12 oy (tarjima, o'qituvchilik). Koreys: 12–18 oy (TOPIK bilan).
+              Natija shaxsiy mehnatga ham bog'liq.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <button class="faq-q">
+            <span class="faq-q-text"
+              >Dars jadvali maktab bilan mos keladimi?</span
+            >
+            <div class="faq-icon">+</div>
+          </button>
+          <div class="faq-a">
+            <p>
+              Ha. Kechqurun 17:00–20:00, dam olish kunlari 10:00–14:00. Maktab
+              jadvali bilan birgalikda ishlashga mo'ljallangan. Oyiga 1-2 marta
+              ota-ona bilan suhbat — farzandingizning o'sishini aytib boramiz.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <button class="faq-q">
+            <span class="faq-q-text"
+              >Kurs tugagandan keyin ish topishda yordam berasizmi?</span
+            >
+            <div class="faq-icon">+</div>
+          </button>
+          <div class="faq-a">
+            <p>
+              Ha. Portfolio tayyorlashda yordam beramiz, GitHub/Behance
+              profilini sozlaymiz, Upwork/Fiverr profil ochamiz. Mahalliy
+              kompaniyalar bilan aloqamiz bor — ayrim bitiruvchilarni tavsiya
+              qilamiz. 80% bitiruvchimiz 6 oy ichida ish topgan.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <button class="faq-q">
+            <span class="faq-q-text"
+              >Bir vaqtda 2 ta kurs o'qish mumkinmi?</span
+            >
+            <div class="faq-icon">+</div>
+          </button>
+          <div class="faq-a">
+            <p>
+              Mumkin — lekin tavsiya etmaymiz dastlab. Birinchi 2 oy 1 ta kursga
+              to'liq e'tibor bering. Keyin ikkinchisini qo'shsa bo'ladi.
+              Istisno: Ingliz tili + IT kursi birga — bu sinergiya beradi.
+            </p>
+          </div>
+        </div>
+        <div class="faq-item" onclick="toggleFaq(this)">
+          <button class="faq-q">
+            <span class="faq-q-text"
+              >Sinov darsini ko'rib qaror qilsam bo'ladimi?</span
+            >
+            <div class="faq-icon">+</div>
+          </button>
+          <div class="faq-a">
+            <p>
+              Albatta. Birinchi dars — bepul va majburiyatsiz. Ota-ona bilan
+              kelasiz, ko'rasiz, o'qituvchi bilan gaplashasiz. Yoqmasa —
+              ketasiz. Hech qanday bosim yo'q. Ko'pchilik o'quvchilar sinov
+              darsidan keyin o'zlari so'ragan.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="./assets/logo.png" alt="" width="72" height="72" />
+          </div>
+          <div class="footer-copy">
+            <h3>Beshariq IT Center</h3>
+            <p>
+              IT, dizayn va tillar bo'yicha amaliy natija beradigan zamonaviy
+              o'quv markazi.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-meta">
+          <a class="footer-chip" href="tel:+998947704100"
+            ><i class="fas fa-phone"></i> +998 94 770 41-00</a
+          >
+          <a class="footer-chip" href="https://t.me/ITCBeshariq_admin"
+            ><i class="fab fa-telegram-plane"></i> Telegram</a
+          >
+        </div>
+        <p>© 2025 Beshariq IT Center · Barcha huquqlar himoyalangan</p>
+      </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
+
